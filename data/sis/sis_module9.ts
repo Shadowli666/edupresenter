@@ -37,7 +37,7 @@ export const SISTEMAS_I_MODULE_9: Module = {
           <p class="text-base text-slate-600">La ficha se completa en cinco apartados. No se solicita programar ni construir prototipos.</p>
         </div>
       `,
-      notes: 'Modalidad individual. La entrega es digital el lunes 07/12/2026, en la clase del lunes. El canal de recepción sigue por confirmar con la extensión: no lo anuncie.'
+      notes: 'Modalidad individual. La entrega es digital el lunes 07/12/2026, al correo institucional 27758801@psm.edu.ve. No anuncie un canal distinto ni un correo personal.'
     },
     {
       id: 'sis9-3',
@@ -210,13 +210,14 @@ flowchart LR
         <div class="space-y-4 text-lg">
           <div class="bg-sky-50 border-l-4 border-sky-600 rounded-xl p-5">
             <p class="text-xl font-bold text-slate-900">Lunes 07/12/2026</p>
-            <p>Entrega digital en formato PDF, identificada con nombre, apellido y cédula.</p>
+            <p>Entrega digital en formato PDF al correo institucional <strong>27758801@psm.edu.ve</strong>, identificada con nombre, apellido y cédula.</p>
+            <p class="text-base">Asunto: <em>Sistemas I · Caso 20 % · Apellido y cédula</em>.</p>
           </div>
           <p>Trabajo individual. Dos fichas iguales sobre el mismo caso se tratan como copia.</p>
           <p class="text-base text-slate-600">La consigna completa y el caso están en Tareas de EduPresenter.</p>
         </div>
       `,
-      notes: 'Confirmar la fecha en voz alta. El canal de recepción está por confirmar con la extensión: si se define antes del lunes, publíquelo en la plataforma. Recordar el plazo de cinco días hábiles para informar resultados y la carga de notas del 07 al 12/12.'
+      notes: 'Confirmar la fecha y el correo en voz alta. El envío debe salir el lunes 07/12; el asunto con asignatura, actividad y apellido evita mezclar las entregas del jueves 03/12 (SQL impreso y SRS de ADS). Recordar el plazo de cinco días hábiles para informar resultados y la carga de notas del 07 al 12/12.'
     },
     {
       id: 'sis9-13',

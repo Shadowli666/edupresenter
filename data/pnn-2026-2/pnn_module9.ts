@@ -621,7 +621,7 @@ Suma de aportes = 205  (coincide con el costo total voraz)</code></pre>
     {
       id: 'pnn9-ejercicios-20',
       title: 'Corte II · ejercicios individuales (20 %)',
-      contentHtml: `<div class="space-y-4 text-lg"><p>Resuelvan individualmente los ejercicios de trazas, intercalación y caminos óptimos. No se exige programar ni presentar un informe.</p><p>La variante se obtiene con el residuo de dividir los dos últimos dígitos de la cédula entre 4.</p><p><a class="text-teal-700 underline" href="pnn-2026-2/corte-2-ejercicios/consigna.pdf" target="_blank" rel="noopener noreferrer">Abrir consigna, variantes y criterios (PDF)</a></p><p>Entrega digital: jueves 03/12/2026. Hora y medio por confirmar.</p></div>`,
+      contentHtml: `<div class="space-y-4 text-lg"><p>Resuelvan individualmente los ejercicios de trazas, intercalación y caminos óptimos. No se exige programar ni presentar un informe.</p><p>La variante se obtiene con el residuo de dividir los dos últimos dígitos de la cédula entre 4.</p><p><a class="text-teal-700 underline" href="pnn-2026-2/corte-2-ejercicios/consigna.pdf" target="_blank" rel="noopener noreferrer">Abrir consigna, variantes y criterios (PDF)</a></p><p>Entrega digital: jueves 03/12/2026, por <strong>correo institucional</strong> a <strong>27758801@psm.edu.ve</strong>. Asunto: <em>PNN II · Ejercicios 20 % · Apellido y cédula</em>.</p></div>`,
       notes: 'Actividad del 20 %. El docente confirmó que el 10 % ya se aplicó mediante taller. Validar medio de recepción con coordinación y verificar remisión del instrumento a Control de Estudios.'
     },
     {
@@ -657,7 +657,7 @@ Suma de aportes = 205  (coincide con el costo total voraz)</code></pre>
     },
     {
       id: 'pnn9-t2', title: 'Ejercicios individuales de trazas y caminos óptimos (20 %)',
-      description: 'Resuelvan la variante según su cédula. Entrega digital el 03/12/2026; hora y medio por confirmar.',
+      description: 'Resuelvan la variante según su cédula. Entrega digital el jueves 03/12/2026 por correo institucional a 27758801@psm.edu.ve; asunto: PNN II · Ejercicios 20 % · Apellido y cédula.',
       items: ['Traza de cinta e intercalación', 'Dos redes dirigidas y caminos mínimos'],
       due: '2026-12-03', corte: 2, weight: '20 %', kind: 'evaluacion', slideId: 'pnn9-ejercicios-20'
     }

@@ -520,7 +520,7 @@ flowchart LR
   }, {
     id: 'sis8-t1',
     title: 'Caso de estudio: Biblioteca Puertas Abiertas',
-    description: 'Segundo corte · 20 % · 20 puntos. Modalidad individual. Entrega digital: lunes 07/12/2026; canal por confirmar. Identifique el trabajo con nombre, apellido y cédula. Lea el caso y complete la ficha; fundamente sus respuestas con información del caso y distinga los hechos de sus propuestas. Elabore la ficha en un documento digital y consérvela en formato PDF.',
+    description: 'Segundo corte · 20 % · 20 puntos. Modalidad individual. Entrega digital: lunes 07/12/2026, por correo institucional a 27758801@psm.edu.ve; asunto: Sistemas I · Caso 20 % · Apellido y cédula. Lea el caso y complete la ficha; fundamente sus respuestas con información del caso y distinga los hechos de sus propuestas. Elabore la ficha en un documento digital y consérvela en formato PDF.',
     items: [
       'CASO. La Biblioteca Puertas Abiertas presta libros a estudiantes y docentes de un instituto. Cuenta con una sala de consulta y un mostrador de atención. Su colección incluye varias copias de algunos títulos, mientras que de otros solo posee un ejemplar. La biblioteca desea mejorar el control de sus préstamos y la atención a las personas usuarias.',
       'Actualmente, cuando una persona pregunta por un libro, la persona encargada busca el título en una lista impresa y revisa un cuaderno donde se anotan los préstamos. Si encuentra un ejemplar disponible, solicita la identificación del usuario y registra a mano su nombre, el código del ejemplar, la fecha del préstamo y la fecha prevista de devolución. Después coloca una marca en la lista impresa para indicar que el ejemplar salió.',

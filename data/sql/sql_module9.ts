@@ -383,7 +383,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
       id: 'sql9-16',
       title: 'Corte II · caso de estudio de normalización (20 %)',
       contentHtml: `
-        <div class="space-y-4 text-lg"><p class="font-bold">Caso de estudio de normalización · 20 %</p><p>Trabajo individual para casa. La consigna incluye la relación de ventas, las reglas del negocio y las cinco actividades con su puntaje.</p><p><a class="text-teal-700 underline" href="sql/corte-2-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir caso y criterios (PDF)</a></p><p>Se evalúa el procedimiento: clave y dependencias, anomalías, descomposición hasta 3FN, conservación y comprobación, integridad. No se exige instalar un gestor ni ejecutar código.</p><p>Entrega <strong>digital</strong>: <strong>jueves 10/12/2026</strong>.</p></div>
+        <div class="space-y-4 text-lg"><p class="font-bold">Caso de estudio de normalización · 20 %</p><p>Trabajo individual para casa. La consigna incluye la relación de ventas, las reglas del negocio y las cinco actividades con su puntaje.</p><p><a class="text-teal-700 underline" href="sql/corte-2-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir caso y criterios (PDF)</a></p><p>Se evalúa el procedimiento: clave y dependencias, anomalías, descomposición hasta 3FN, conservación y comprobación, integridad. No se exige instalar un gestor ni ejecutar código.</p><p>Entrega <strong>digital</strong>: <strong>jueves 10/12/2026</strong>, por <strong>correo institucional</strong> a <strong>27758801@psm.edu.ve</strong>. Asunto: <em>SQL · Caso 20 % · Apellido y cédula</em>.</p></div>
       `,
       notes: 'Fecha fijada por el docente el 30/11: jueves 10/12/2026, dentro de la semana de cierre. Avisar que las notas del corte se cargan en DACE del 07 al 12/12 y que el plazo de cinco días hábiles para informar resultados vence fuera de esa ventana: conviene calificar entre el 10 y el 11.'
     },
@@ -446,7 +446,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
     {
       id: 'sql9-t2',
       title: 'Caso de estudio de normalización (20 %)',
-      description: 'Caso individual para casa, distinto del caso del 10 %. Consigna, datos y criterios publicados en PDF. Entrega digital el jueves 10/12/2026.',
+      description: 'Caso individual para casa, distinto del caso del 10 %. Consigna, datos y criterios publicados en PDF. Entrega digital el jueves 10/12/2026 por correo institucional a 27758801@psm.edu.ve; asunto: SQL · Caso 20 % · Apellido y cédula.',
       due: '2026-12-10', corte: 2, weight: '20 %', kind: 'evaluacion', slideId: 'sql9-16'
     }
   ]
