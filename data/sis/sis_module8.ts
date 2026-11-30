@@ -511,6 +511,13 @@ flowchart LR
     }
   ],
   tasks: [{
+    id: 'sis8-t0',
+    title: 'Evaluación aplicada sobre modelos de proceso (10 %)',
+    description: 'Constancia: evaluación del segundo corte ya realizada. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
+    corte: 2,
+    weight: '10 %',
+    kind: 'evaluacion'
+  }, {
     id: 'sis8-t1',
     title: 'Caso de estudio: Biblioteca Puertas Abiertas',
     description: 'Segundo corte · 20 % · 20 puntos. Modalidad individual. Entrega digital: lunes 07/12/2026; canal por confirmar. Identifique el trabajo con nombre, apellido y cédula. Lea el caso y complete la ficha; fundamente sus respuestas con información del caso y distinga los hechos de sus propuestas. Elabore la ficha en un documento digital y consérvela en formato PDF.',

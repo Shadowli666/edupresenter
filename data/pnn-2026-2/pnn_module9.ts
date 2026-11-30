@@ -651,6 +651,11 @@ Suma de aportes = 205  (coincide con el costo total voraz)</code></pre>
   ],
   tasks: [
     {
+      id: 'pnn9-t0', title: 'Taller aplicado (10 %)',
+      description: 'Constancia: taller del segundo corte ya aplicado. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
+      corte: 2, weight: '10 %', kind: 'evaluacion'
+    },
+    {
       id: 'pnn9-t2', title: 'Ejercicios individuales de trazas y caminos óptimos (20 %)',
       description: 'Resuelvan la variante según su cédula. Entrega digital el 03/12/2026; hora y medio por confirmar.',
       items: ['Traza de cinta e intercalación', 'Dos redes dirigidas y caminos mínimos'],
