@@ -422,7 +422,6 @@ flowchart LR
     }
   ],
   tasks: [
-    { id: 'ads9-t3', title: 'Estudio de caso (20 %)', description: 'Estudio de caso del segundo corte. La fecha y el medio se comunicarán en clase.', corte: 2, weight: '20 %', kind: 'evaluacion', slideId: 'ads9-12' },
     {
       id: 'ads9-t1',
       title: 'Antecedente: taller en parejas (10 %)',
