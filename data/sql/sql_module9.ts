@@ -381,11 +381,11 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
     },
     {
       id: 'sql9-16',
-      title: 'Corte II · caso de estudio (20 %)',
+      title: 'Corte II · caso de estudio de normalización (20 %)',
       contentHtml: `
-        <div class="space-y-4"><p class="text-lg font-bold">Caso de estudio de normalización · 20 %</p><p>Desarrollen individualmente para casa el caso de estudio de normalización, distinto del caso incluido en la entrega del 10 %.</p><p>La fecha y el medio de entrega se comunicarán en clase.</p></div>
+        <div class="space-y-4 text-lg"><p class="font-bold">Caso de estudio de normalización · 20 %</p><p>Trabajo individual para casa. La consigna incluye la relación de ventas, las reglas del negocio y las cinco actividades con su puntaje.</p><p><a class="text-teal-700 underline" href="sql/corte-2-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir caso y criterios (PDF)</a></p><p>Se evalúa el procedimiento: clave y dependencias, anomalías, descomposición hasta 3FN, conservación y comprobación, integridad. No se exige instalar un gestor ni ejecutar código.</p><p>Fecha y medio de entrega: por confirmar.</p></div>
       `,
-      notes: 'El docente propone la última semana del segundo corte. Verificar autorización y margen de cierre antes de anunciar fecha.'
+      notes: 'Caso distinto del taller de normalización del 20/11 (10 %). El PDF se publicó desde 04-Evaluaciones/ELECTIVA-II-SQL/Corte-II-Caso-normalizacion-20pct/. Falta fijar fecha y canal; el medio digital debe conciliarse con coordinación.'
     },
     {
       id: 'sql9-17',
@@ -446,7 +446,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
     {
       id: 'sql9-t2',
       title: 'Caso de estudio de normalización (20 %)',
-      description: 'Caso de normalización individual para casa, distinto del caso incluido en el 10 %. La fecha y el medio se comunicarán en clase.',
+      description: 'Caso individual para casa, distinto del taller de normalización del 20/11. Consigna, datos y criterios publicados en PDF. Fecha y medio de entrega: por confirmar.',
       corte: 2, weight: '20 %', kind: 'evaluacion', slideId: 'sql9-16'
     }
   ]
