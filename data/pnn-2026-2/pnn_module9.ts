@@ -652,7 +652,7 @@ Suma de aportes = 205  (coincide con el costo total voraz)</code></pre>
   tasks: [
     {
       id: 'pnn9-t0', title: 'Taller aplicado (10 %)',
-      description: 'Constancia: taller del segundo corte ya aplicado. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
+      description: 'Constancia: taller del segundo corte realizado el viernes 20/11/2026. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
       corte: 2, weight: '10 %', kind: 'evaluacion'
     },
     {

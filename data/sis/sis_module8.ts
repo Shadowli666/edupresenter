@@ -513,7 +513,7 @@ flowchart LR
   tasks: [{
     id: 'sis8-t0',
     title: 'Evaluación aplicada sobre modelos de proceso (10 %)',
-    description: 'Constancia: evaluación del segundo corte ya realizada. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
+    description: 'Constancia: evaluación del segundo corte realizada el lunes 23/11/2026. No requiere entrega adicional ni nueva corrección por parte del estudiante.',
     corte: 2,
     weight: '10 %',
     kind: 'evaluacion'
