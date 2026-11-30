@@ -375,9 +375,9 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
       id: 'sql9-15',
       title: 'Corte II · informe y caso (10 %)',
       contentHtml: `
-        <div class="space-y-4 text-lg"><p class="font-bold">Informe teórico y caso de normalización · 10 %</p><p>Trabajo individual para casa: informe teórico y caso de normalización en una sola entrega.</p><p>Entrega: <strong>jueves 03/12/2026</strong>, en la clase. Medio de entrega por confirmar.</p></div>
+        <div class="space-y-4 text-lg"><p class="font-bold">Informe teórico y caso de normalización · 10 %</p><p>Trabajo individual para casa: un único informe que integra la fundamentación teórica y el análisis de un caso de pedidos de una tienda. No se requiere programar ni ejecutar SQL.</p><p><a class="text-teal-700 underline" href="sql/corte-2-informe-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir consigna, caso y criterios (PDF)</a></p><p>Entrega: <strong>jueves 03/12/2026</strong>, en la clase. Medio de entrega por confirmar.</p></div>
       `,
-      notes: 'Fecha fijada por el docente el 30/11: jueves 03/12/2026. Pendiente: medio de entrega y distribución interna de los 10 puntos entre informe y caso. Confirmar si el taller de normalización aplicado en el aula el 20/11 contó como este 10 % o como actividad formativa; si contó, el corte sumaría 40 % y habría que ajustar.'
+      notes: 'Fecha fijada por el docente el 30/11. El caso del 10 % (pedidos de una tienda) es distinto del 20 % (ventas). El docente indicó que el taller de normalización del 20/11 probablemente no se ejecutó: confirmar antes de darlo por aplicado y no publicar constancia de ese taller. Queda la tensión normativa del numeral 24 (informes tipo ensayo en materias prácticas).'
     },
     {
       id: 'sql9-16',
@@ -439,7 +439,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
     {
       id: 'sql9-t1',
       title: 'Informe y caso de normalización (10 %)',
-      description: 'Trabajo individual para casa: informe teórico y caso de normalización en una sola entrega. Entrega el jueves 03/12/2026; medio por confirmar.',
+      description: 'Un único informe individual que integra la fundamentación teórica y el análisis de un caso de pedidos. Consigna y criterios publicados en PDF. Entrega el jueves 03/12/2026; medio por confirmar.',
       items: ['Informe teórico', 'Caso de normalización'],
       due: '2026-12-03', corte: 2, weight: '10 %', kind: 'evaluacion', slideId: 'sql9-15'
     },
