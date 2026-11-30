@@ -375,7 +375,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
       id: 'sql9-15',
       title: 'Corte II · informe y caso (10 %)',
       contentHtml: `
-        <div class="space-y-4 text-lg"><p class="font-bold">Informe teórico y caso de normalización · 10 %</p><p>Trabajo individual para casa: un único informe que integra la fundamentación teórica y el análisis de un caso de pedidos de una tienda. No se requiere programar ni ejecutar SQL.</p><p><a class="text-teal-700 underline" href="sql/corte-2-informe-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir consigna, caso y criterios (PDF)</a></p><p>Entrega: <strong>jueves 03/12/2026</strong>, en la clase. Medio de entrega por confirmar.</p></div>
+        <div class="space-y-4 text-lg"><p class="font-bold">Informe teórico y caso de normalización · 10 %</p><p>Trabajo individual para casa: un único informe que integra la fundamentación teórica y el análisis de un caso de pedidos de una tienda. No se requiere programar ni ejecutar SQL.</p><p><a class="text-teal-700 underline" href="sql/corte-2-informe-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir consigna, caso y criterios (PDF)</a></p><p>Entrega: <strong>jueves 03/12/2026</strong>, en la clase, <strong>impreso</strong>.</p></div>
       `,
       notes: 'Fecha fijada por el docente el 30/11. El caso del 10 % (pedidos de una tienda) es distinto del 20 % (ventas). El docente indicó que el taller de normalización del 20/11 probablemente no se ejecutó: confirmar antes de darlo por aplicado y no publicar constancia de ese taller. Queda la tensión normativa del numeral 24 (informes tipo ensayo en materias prácticas).'
     },
@@ -383,7 +383,7 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
       id: 'sql9-16',
       title: 'Corte II · caso de estudio de normalización (20 %)',
       contentHtml: `
-        <div class="space-y-4 text-lg"><p class="font-bold">Caso de estudio de normalización · 20 %</p><p>Trabajo individual para casa. La consigna incluye la relación de ventas, las reglas del negocio y las cinco actividades con su puntaje.</p><p><a class="text-teal-700 underline" href="sql/corte-2-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir caso y criterios (PDF)</a></p><p>Se evalúa el procedimiento: clave y dependencias, anomalías, descomposición hasta 3FN, conservación y comprobación, integridad. No se exige instalar un gestor ni ejecutar código.</p><p>Entrega: <strong>jueves 10/12/2026</strong>, en la clase. Medio de entrega por confirmar.</p></div>
+        <div class="space-y-4 text-lg"><p class="font-bold">Caso de estudio de normalización · 20 %</p><p>Trabajo individual para casa. La consigna incluye la relación de ventas, las reglas del negocio y las cinco actividades con su puntaje.</p><p><a class="text-teal-700 underline" href="sql/corte-2-normalizacion/estudiante.pdf" target="_blank" rel="noopener noreferrer">Abrir caso y criterios (PDF)</a></p><p>Se evalúa el procedimiento: clave y dependencias, anomalías, descomposición hasta 3FN, conservación y comprobación, integridad. No se exige instalar un gestor ni ejecutar código.</p><p>Entrega <strong>digital</strong>: <strong>jueves 10/12/2026</strong>.</p></div>
       `,
       notes: 'Fecha fijada por el docente el 30/11: jueves 10/12/2026, dentro de la semana de cierre. Avisar que las notas del corte se cargan en DACE del 07 al 12/12 y que el plazo de cinco días hábiles para informar resultados vence fuera de esa ventana: conviene calificar entre el 10 y el 11.'
     },
@@ -439,14 +439,14 @@ nota_entrega(nro_nota, fecha, rif_cliente, razon_social, telefono_cliente,
     {
       id: 'sql9-t1',
       title: 'Informe y caso de normalización (10 %)',
-      description: 'Un único informe individual que integra la fundamentación teórica y el análisis de un caso de pedidos. Consigna y criterios publicados en PDF. Entrega el jueves 03/12/2026; medio por confirmar.',
+      description: 'Un único informe individual que integra la fundamentación teórica y el análisis de un caso de pedidos. Consigna y criterios publicados en PDF. Entrega impresa en clase el jueves 03/12/2026.',
       items: ['Informe teórico', 'Caso de normalización'],
       due: '2026-12-03', corte: 2, weight: '10 %', kind: 'evaluacion', slideId: 'sql9-15'
     },
     {
       id: 'sql9-t2',
       title: 'Caso de estudio de normalización (20 %)',
-      description: 'Caso individual para casa, distinto del taller de normalización del 20/11. Consigna, datos y criterios publicados en PDF. Entrega el jueves 10/12/2026; medio por confirmar.',
+      description: 'Caso individual para casa, distinto del caso del 10 %. Consigna, datos y criterios publicados en PDF. Entrega digital el jueves 10/12/2026.',
       due: '2026-12-10', corte: 2, weight: '20 %', kind: 'evaluacion', slideId: 'sql9-16'
     }
   ]
